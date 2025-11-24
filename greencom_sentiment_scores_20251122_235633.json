@@ -1,0 +1,57 @@
+{
+  "Technology": {
+    "count": 2,
+    "mean": 0.0,
+    "median": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "positive_ratio": 0.0,
+    "negative_ratio": 1.0,
+    "neutral_ratio": 0.0
+  },
+  "Service": {
+    "count": 12,
+    "mean": 83.33333333333333,
+    "median": 100.0,
+    "std": 37.26779962499649,
+    "min": 0.0,
+    "max": 100.0,
+    "positive_ratio": 0.8333333333333334,
+    "negative_ratio": 0.16666666666666666,
+    "neutral_ratio": 0.0
+  },
+  "Price": {
+    "count": 8,
+    "mean": 100.0,
+    "median": 100.0,
+    "std": 0.0,
+    "min": 100.0,
+    "max": 100.0,
+    "positive_ratio": 1.0,
+    "negative_ratio": 0.0,
+    "neutral_ratio": 0.0
+  },
+  "Design": {
+    "count": 8,
+    "mean": 100.0,
+    "median": 100.0,
+    "std": 0.0,
+    "min": 100.0,
+    "max": 100.0,
+    "positive_ratio": 1.0,
+    "negative_ratio": 0.0,
+    "neutral_ratio": 0.0
+  },
+  "Brand Image": {
+    "count": 2,
+    "mean": 100.0,
+    "median": 100.0,
+    "std": 0.0,
+    "min": 100.0,
+    "max": 100.0,
+    "positive_ratio": 1.0,
+    "negative_ratio": 0.0,
+    "neutral_ratio": 0.0
+  }
+}

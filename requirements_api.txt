@@ -1,0 +1,9 @@
+flask
+praw
+pandas
+numpy
+textblob
+vaderSentiment
+python-dateutil
+nltk
+feedparser

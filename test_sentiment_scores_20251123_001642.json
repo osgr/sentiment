@@ -1,0 +1,90 @@
+{
+  "Price": {
+    "count": 306,
+    "mean": 77.34444444444445,
+    "median": 100.0,
+    "std": 39.255814088158175,
+    "min": 0.0,
+    "max": 100.0,
+    "positive_ratio": 0.7549019607843137,
+    "negative_ratio": 0.21241830065359477,
+    "neutral_ratio": 0.032679738562091505
+  },
+  "Technology": {
+    "count": 1118,
+    "mean": 60.16574239713775,
+    "median": 100.0,
+    "std": 45.449612135114954,
+    "min": 0.0,
+    "max": 100.0,
+    "positive_ratio": 0.5787119856887298,
+    "negative_ratio": 0.36583184257602863,
+    "neutral_ratio": 0.055456171735241505
+  },
+  "Service": {
+    "count": 269,
+    "mean": 80.37174721189591,
+    "median": 100.0,
+    "std": 37.990935393066955,
+    "min": 0.0,
+    "max": 100.0,
+    "positive_ratio": 0.8029739776951673,
+    "negative_ratio": 0.1821561338289963,
+    "neutral_ratio": 0.01486988847583643
+  },
+  "User Experience": {
+    "count": 171,
+    "mean": 75.69766081871344,
+    "median": 100.0,
+    "std": 41.18673344745963,
+    "min": 0.0,
+    "max": 100.0,
+    "positive_ratio": 0.7485380116959064,
+    "negative_ratio": 0.23976608187134502,
+    "neutral_ratio": 0.011695906432748537
+  },
+  "Design": {
+    "count": 346,
+    "mean": 75.83670520231213,
+    "median": 100.0,
+    "std": 39.87302983495802,
+    "min": 0.0,
+    "max": 100.0,
+    "positive_ratio": 0.7398843930635838,
+    "negative_ratio": 0.20520231213872833,
+    "neutral_ratio": 0.05491329479768786
+  },
+  "Product Quality": {
+    "count": 130,
+    "mean": 71.50615384615384,
+    "median": 100.0,
+    "std": 42.54807372272913,
+    "min": 0.0,
+    "max": 100.0,
+    "positive_ratio": 0.6923076923076923,
+    "negative_ratio": 0.26153846153846155,
+    "neutral_ratio": 0.046153846153846156
+  },
+  "Brand Image": {
+    "count": 291,
+    "mean": 75.09450171821305,
+    "median": 100.0,
+    "std": 40.55001286870399,
+    "min": 0.0,
+    "max": 100.0,
+    "positive_ratio": 0.738831615120275,
+    "negative_ratio": 0.2268041237113402,
+    "neutral_ratio": 0.03436426116838488
+  },
+  "Innovation": {
+    "count": 70,
+    "mean": 81.49428571428572,
+    "median": 100.0,
+    "std": 37.336071741162385,
+    "min": 0.0,
+    "max": 100.0,
+    "positive_ratio": 0.8,
+    "negative_ratio": 0.17142857142857143,
+    "neutral_ratio": 0.02857142857142857
+  }
+}
