@@ -7,3 +7,5 @@ vaderSentiment
 python-dateutil
 nltk
 feedparser
+beautifulsoup4
+requests
